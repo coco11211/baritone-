@@ -77,6 +77,36 @@ public interface IBaritone {
     IFarmProcess getFarmProcess();
 
     /**
+     * @return The {@link ICombatProcess} instance
+     * @see ICombatProcess
+     */
+    ICombatProcess getCombatProcess();
+
+    /**
+     * @return The {@link IAnimalRanchingProcess} instance
+     * @see IAnimalRanchingProcess
+     */
+    IAnimalRanchingProcess getAnimalRanchingProcess();
+
+    /**
+     * @return The {@link IVillagerManagementProcess} instance
+     * @see IVillagerManagementProcess
+     */
+    IVillagerManagementProcess getVillagerManagementProcess();
+
+    /**
+     * @return The {@link ILogisticsProcess} instance
+     * @see ILogisticsProcess
+     */
+    ILogisticsProcess getLogisticsProcess();
+
+    /**
+     * @return The {@link ISurvivalProcess} instance
+     * @see ISurvivalProcess
+     */
+    ISurvivalProcess getSurvivalProcess();
+
+    /**
      * @return The {@link ICustomGoalProcess} instance
      * @see ICustomGoalProcess
      */

@@ -78,6 +78,11 @@ public class Baritone implements IBaritone {
     private final BuilderProcess builderProcess;
     private final ExploreProcess exploreProcess;
     private final FarmProcess farmProcess;
+    private final CombatProcess combatProcess;
+    private final AnimalRanchingProcess animalRanchingProcess;
+    private final VillagerManagementProcess villagerManagementProcess;
+    private final LogisticsProcess logisticsProcess;
+    private final SurvivalProcess survivalProcess;
     private final InventoryPauserProcess inventoryPauserProcess;
     private final IElytraProcess elytraProcess;
 
@@ -121,6 +126,11 @@ public class Baritone implements IBaritone {
             this.builderProcess          = this.registerProcess(BuilderProcess::new);
             this.exploreProcess          = this.registerProcess(ExploreProcess::new);
             this.farmProcess             = this.registerProcess(FarmProcess::new);
+            this.combatProcess           = this.registerProcess(CombatProcess::new);
+            this.animalRanchingProcess   = this.registerProcess(AnimalRanchingProcess::new);
+            this.villagerManagementProcess = this.registerProcess(VillagerManagementProcess::new);
+            this.logisticsProcess        = this.registerProcess(LogisticsProcess::new);
+            this.survivalProcess         = this.registerProcess(SurvivalProcess::new);
             this.inventoryPauserProcess  = this.registerProcess(InventoryPauserProcess::new);
             this.elytraProcess           = this.registerProcess(ElytraProcess::create);
             this.registerProcess(BackfillProcess::new);
@@ -204,6 +214,31 @@ public class Baritone implements IBaritone {
     @Override
     public FarmProcess getFarmProcess() {
         return this.farmProcess;
+    }
+
+    @Override
+    public CombatProcess getCombatProcess() {
+        return this.combatProcess;
+    }
+
+    @Override
+    public AnimalRanchingProcess getAnimalRanchingProcess() {
+        return this.animalRanchingProcess;
+    }
+
+    @Override
+    public VillagerManagementProcess getVillagerManagementProcess() {
+        return this.villagerManagementProcess;
+    }
+
+    @Override
+    public LogisticsProcess getLogisticsProcess() {
+        return this.logisticsProcess;
+    }
+
+    @Override
+    public SurvivalProcess getSurvivalProcess() {
+        return this.survivalProcess;
     }
 
     public InventoryPauserProcess getInventoryPauserProcess() {
